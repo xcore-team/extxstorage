@@ -1,6 +1,4 @@
-xcoreRuntime
-
-# Optionnelles — installer uniquement celle du backend réellement configuré
-# (import paresseux dans backends.py, voir INTEGRATION.md §6) :
-# aioboto3>=13.0    # backend s3 / r2
-# supabase>=2.0.0   # backend supabase
+# Aucune dépendance obligatoire (backend local).
+# Selon le backend configuré, installer en plus :
+#   s3 / r2  : aioboto3==15.5.0
+#   supabase : supabase==2.34.3
