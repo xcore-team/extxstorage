@@ -1,5 +1,5 @@
 name: extxstorage
-version: "1.0.0"
+version: "1.1.0"
 entry_class: main:StorageService
 description: >
   Extension XCore de stockage de fichiers (blob I/O) — backends local,
@@ -7,5 +7,5 @@ description: >
   de stockage interne de xform pour être partagée par n'importe quel plugin
   (xform, xstock, xassets, xfleet...) sans réimplémenter la logique
   d'upload/validation.
-homepage: https://github.com/traoreera/extxstorage
-repository: https://github.com/traoreera/extxstorage
+homepage: https://github.com/xcore-team/extxstorage
+repository: https://github.com/xcore-team/extxstorage

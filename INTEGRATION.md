@@ -71,8 +71,10 @@ Suppression en masse — retourne le nombre de fichiers supprimés.
 URL permanente — `None` si le backend ne la supporte pas ou si le bucket
 n'est pas public (`s3.public`/`supabase.public: false`).
 
-### `get_signed_url(file_id, namespace, stored_name=None, expires_in=3600) -> str | None`
-URL temporaire signée.
+### `get_signed_url(file_id, namespace, stored_name=None, expires_in=3600, tenant_id=None) -> str | None`
+URL temporaire signée, durée plafonnée à 3600 secondes. Avec `tenant_id`, le
+`namespace` doit commencer par `<tenant_id>/` (voir `tenant_namespace()`) et le
+tenant fait partie de la signature : une URL ne vaut que pour son tenant.
 
 ## 4. `namespace` — convention obligatoire
 

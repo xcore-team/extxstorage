@@ -61,6 +61,7 @@ extxstorage/
 ├── service.yaml     # Manifeste de l'extension
 ├── main.py           # StorageService (BaseService) — point d'entrée
 ├── backends.py         # LocalBackend, S3Backend, SupabaseBackend, build_backend()
+├── tenant_paths.py     # Chemins isolés par tenant, durée maximale des URL signées
 └── uploader.py          # FileUploader — validation + orchestration
 ```
 
